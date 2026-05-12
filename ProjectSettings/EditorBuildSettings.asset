@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 95da18bdade761747ad927f941d9dc51
+  - enabled: 1
+    path: Assets/Scenes/MainGame.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/SetupGame.unity
+    guid: 1039d8fd7155b524a973d28345d5d7d3
+  - enabled: 1
+    path: Assets/Scenes/LobbyScene.unity
+    guid: 0b441982f9fbd184a89bdad6e9898899
+  - enabled: 1
+    path: Assets/Scenes/MainGameLocal.unity
+    guid: 7ad5f171f6af9514fa64f7b351417d66
+  - enabled: 1
+    path: Assets/Scenes/MainGameNineLocal.unity
+    guid: bd499e19ca757e2429f5a25a15b69026
+  - enabled: 1
+    path: Assets/Scenes/MainGameNine.unity
+    guid: f9ab5c5b917616747b584776f75f7bf7
+  - enabled: 1
+    path: Assets/Scenes/MainGameLocal Older.unity
+    guid: 8df703d9892276c458ebef046585b88b
+  - enabled: 0
+    path: Assets/Scenes/MainGameNineLocalOld.unity
+    guid: b0030d32d20d5d144b230669ced2cb65
+  - enabled: 0
+    path: Assets/Scenes/MirrorTest.unity
+    guid: e62d5ea77fefa6b41bd9e1034140a04c
+  m_configObjects: {}

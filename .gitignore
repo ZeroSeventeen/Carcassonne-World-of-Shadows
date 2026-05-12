@@ -1,0 +1,51 @@
+# ============ Unity: временные и служебные ============
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+Builds/
+Builds2/
+FinalBuild/
+
+# Rider / VS / VSCode и прочие IDE
+.vs/
+.vscode/
+.idea/
+*.sln
+*.csproj
+*.unityproj
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# Кэш пакетов
+Packages/com.unity.package-manager-ui/
+Packages/packages-lock.json
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Crash Reports
+*.stacktrace
+
+# Собранные файлы (exe/apk и т.д.)
+*.exe
+*.apk
+*.aab
+*.ipa
+*.app
+*.xcodeproj
+*.xcworkspace
+*.msi
+*.zip
+*.7z
+*.rar

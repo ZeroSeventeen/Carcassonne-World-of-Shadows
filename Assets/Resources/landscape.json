@@ -1,0 +1,349 @@
+{
+  "cards": [
+    {
+      "id": 1,
+      "landscape": "CityWall;City;City;City;City;City;CityWall;Field;CityWall;CityWall;CityWall;CityWall;CityWall;Field;Field;Field;Field;Field;Field;Field;Field;Road;Road;Road;Road;Road;Road;Road;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field"
+    },
+    {
+      "id": 2,
+      "landscape": "City;City;City;City;City;City;City;City;City;City;City;City;City;City;City;City;City;City;City;City;City;City;City;City;CityWall;City;City;City;City;City;CityWall;Field;CityWall;City;City;City;CityWall;Field;Field;Field;CityWall;City;CityWall;Field;Field;Field;Field;Field;CityWall"
+    },
+    {
+      "id": 3,
+      "landscape": "CityWall;Field;Field;Field;Field;Field;CityWall;City;CityWall;Field;Field;Field;CityWall;City;City;City;CityWall;CityWall;CityWall;City;City;City;City;City;City;City;City;City;City;City;CityWall;CityWall;CityWall;City;City;City;CityWall;Field;Field;Field;CityWall;City;CityWall;Field;Field;Field;Field;Field;CityWall"
+    },
+    {
+      "id": 4,
+      "landscape": "Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Field;Road;Road;Road;Field;Field;Field;Road;Road;Field;Field;Field;Field;Field;Road;Field;Field;Field;Field;Field;Field;Road;Field;Field;Field"
+    },
+    {
+      "id": 5,
+      "landscape": "F;F;F;R;F;F;CW;F;F;F;R;F;CW;C;F;F;F;R;F;CW;C;F;F;F;R;F;CW;C;F;F;F;R;F;CW;C;F;F;F;R;F;CW;C;F;F;F;R;F;F;CW"
+    },
+    {
+      "id": 6,
+      "landscape": "CW;C;C;C;C;C;CW;F;CW;CW;CW;CW;CW;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F"
+    },
+    {
+      "id": 7,
+      "landscape": "F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;M;M;F;F;F;F;F;M;M;F;F;F;F;F;F;F;F"
+    },
+    {
+      "id": 8,
+      "landscape": "F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;R;R;R;F;F;F;R;R;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F"
+    },
+    {
+
+      "id": 9,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;F;F;F;F;R;R;F;F;F;R;R;F;F;F;F;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F"
+    },
+    {
+      "id": 10,
+      "landscape": "F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;R;R;F;M;M;F;F;R;F;F;M;M;R;R;R;F;F;F;F;F;F;F;F"
+    },
+    {
+      "id": 11,
+      "landscape": "CW;F;F;F;F;F;CW;C;CW;F;F;F;CW;C;C;CW;F;F;F;CW;C;C;CW;F;F;F;CW;C;C;CW;F;F;F;CW;C;C;CW;F;F;F;CW;C;CW;F;F;F;F;F;CW"
+    },
+    {
+      "id": 12,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;R;R;R;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;"
+    },
+    {
+      "id": 13,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;R;R;R;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;"
+    },
+    {
+      "id": 14,
+      "landscape": "F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;B;B;B;F;F;R;R;B;B;B;R;R;F;F;B;B;B;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;"
+    },
+    {
+      "id": 15,
+      "landscape": "CW;C;C;C;C;C;CW;F;CW;CW;CW;CW;CW;F;F;F;F;F;F;F;F;R;R;B;B;B;R;R;F;F;F;B;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;"
+    },
+    {
+      "id": 16,
+      "landscape": "CW;C;C;C;C;C;CW;F;CW;CW;CW;CW;CW;F;F;F;F;F;F;F;F;R;R;R;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F"
+    },
+    {
+      "id": 17,
+      "landscape": "C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;"
+    },
+    {
+      "id": 18,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;"
+    },
+    {
+      "id": 19,
+      "landscape": "CW;C;C;C;C;C;CW;F;CW;CW;CW;CW;CW;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;M;M;F;F;F;F;F;M;M;F;F;F;F;F;F;F;F;"
+    },
+    {
+      "id": 20,
+      "landscape": "CW;C;C;C;C;C;B;F;CW;CW;CW;CW;B;C;F;F;F;F;F;CW;C;F;F;F;F;F;CW;C;F;F;F;F;F;CW;C;F;F;F;F;F;CW;C;F;F;F;F;F;F;CW;"
+    },
+    {
+      "id": 21,
+      "landscape": "F;F;F;R;F;F;CW;F;F;R;R;F;CW;C;F;R;R;F;F;CW;C;R;R;F;F;CW;C;C;F;F;F;CW;C;C;C;F;CW;CW;C;C;C;C;CW;C;C;C;C;C;C;"
+    },
+    {
+      "id": 22,
+      "landscape": "C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;CW;C;C;C;C;C;CW;F;CW;C;C;C;CW;F;F;F;CW;C;CW;F;F;F;F;F;CW"
+    },
+    {
+      "id": 23,
+      "landscape": "CW;C;C;C;C;C;CW;F;CW;CW;CW;CW;CW;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F"
+    },
+    {
+      "id": 24,
+      "landscape": "CW;F;F;R;F;F;F;C;CW;F;R;R;F;F;C;CW;F;F;R;R;F;C;C;CW;F;F;R;R;C;C;C;CW;F;F;F;C;C;C;C;C;CW;F;C;C;C;C;C;C;CW;"
+    },
+    {
+      "id": 25,
+      "landscape": "C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;CW;C;C;C;C;C;CW;R;CW;C;C;C;CW;F;R;F;CW;C;CW;F;F;R;F;F;CW"
+    },
+    {
+      "id": 26,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;"
+    },
+    {
+      "id": 27,
+      "landscape": "CW;F;F;F;F;F;CW;C;CW;F;F;F;CW;C;C;C;CW;CW;CW;C;C;C;C;C;C;C;C;C;C;C;CW;CW;CW;C;C;C;CW;F;F;F;CW;C;CW;F;F;F;F;F;CW"
+    },
+    {
+      "id": 28,
+      "landscape": "F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;R;R;R;B;R;R;R;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;"
+    },
+    {
+      "id": 29,
+      "landscape": "C;C;C;C;C;C;CW;C;C;C;C;CW;CW;F;C;C;C;CW;F;F;F;C;C;CW;F;F;F;F;C;CW;F;F;F;F;F;C;CW;F;F;F;F;F;CW;F;F;F;F;F;F;"
+    },
+    {
+      "id": 30,
+      "landscape": "F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;B;B;B;F;F;R;R;B;B;B;R;R;F;F;B;B;B;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;"
+    },
+    {
+      "id": 31,
+      "landscape": "CW;C;C;C;C;C;CW;F;CW;CW;CW;CW;CW;F;F;F;F;F;F;F;F;F;F;F;R;R;R;R;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;"
+    },
+    {
+      "id": 32,
+      "landscape": "CW;C;C;C;C;C;C;F;CW;CW;C;C;C;C;F;F;F;CW;C;C;C;F;F;F;F;CW;C;C;F;F;F;F;F;CW;C;F;F;F;F;F;CW;C;F;F;F;F;F;F;CW;"
+    },
+    {
+      "id": 33,
+      "landscape": "C;C;C;C;C;C;CW;C;C;C;C;CW;CW;F;C;C;C;CW;F;F;F;C;C;CW;F;F;R;R;C;CW;F;F;R;R;F;C;CW;F;R;R;F;F;CW;F;F;R;F;F;F;"
+    },
+    {
+      "id": 34,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;"
+    },
+    {
+      "id": 35,
+      "landscape": "F;F;F;F;F;F;F;F;M;M;M;M;M;F;F;M;M;M;M;M;F;F;M;M;M;M;M;F;F;M;M;M;M;M;F;F;M;M;M;M;M;F;F;F;F;F;F;F;F;"
+    },
+    {
+      "id": 36,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;"
+    },
+    {
+      "id": 37,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;B;R;R;R;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;"
+    },
+    {
+      "id": 38,
+      "landscape": "F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;R;R;R;R;R;R;R;F;F;F;F;F;F;F;F;CW;CW;CW;CW;CW;F;CW;C;C;C;C;C;CW;"
+    },
+    {
+      "id": 39,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;B;F;F;F;F;F;F;B;F;F;F;R;R;B;B;B;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;"
+    },
+    {
+      "id": 40,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;B;R;R;R;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;"
+    },
+    {
+      "id": 41,
+      "landscape": "F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;R;R;R;R;R;R;R;F;F;F;F;F;F;F;F;CW;CW;CW;CW;CW;F;CW;C;C;C;C;C;CW;"
+    },
+    {
+      "id": 42,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;B;F;F;F;R;R;R;B;B;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;"
+    },
+    {
+      "id": 43,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;M;M;M;F;F;F;F;M;M;M;F;F;F;F;M;M;M;F;F;F;F;F;F;F;F;F;"
+    },
+    {
+      "id": 44,
+      "landscape": "CW;C;C;C;C;C;C;F;CW;CW;C;C;C;C;F;F;F;CW;C;C;C;F;F;F;F;CW;C;C;F;F;F;F;F;CW;C;F;F;F;F;F;CW;C;F;F;F;F;F;F;CW;"
+    },
+    {
+      "id": 45,
+      "landscape": "CW;F;F;R;F;F;CW;C;CW;F;R;F;CW;C;C;C;CW;R;CW;C;C;C;C;C;CW;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;"
+    },
+    {
+      "id": 46,
+      "landscape": "CW;C;C;C;C;C;CW;F;CW;CW;CW;CW;CW;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;CW;CW;CW;CW;CW;F;CW;C;C;C;C;C;CW;"
+    },
+    {
+      "id": 47,
+      "landscape": "F;F;F;F;F;F;CW;F;F;F;F;F;CW;C;F;F;F;F;F;CW;C;F;F;F;F;F;CW;C;F;F;F;F;F;CW;C;F;F;F;F;F;CW;C;F;F;F;F;F;F;CW"
+    },
+    {
+      "id": 48,
+      "landscape": "C;C;C;C;C;C;CW;C;C;C;C;C;CW;F;C;C;C;C;CW;F;F;C;C;C;CW;F;F;F;C;C;C;C;CW;F;F;C;C;C;C;C;CW;F;C;C;C;C;C;C;CW;"
+    },
+    {
+      "id": 49,
+      "landscape": "CW;C;C;C;C;C;CW;F;CW;CW;CW;CW;CW;F;F;F;F;F;F;F;F;R;R;R;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F"
+    },
+    {
+      "id": 50,
+      "landscape": "F;F;F;F;F;F;CW;F;F;F;F;F;CW;C;F;F;F;F;F;CW;C;F;F;F;F;CW;C;C;F;F;F;CW;C;C;C;F;CW;CW;C;C;C;C;CW;C;C;C;C;C;C;"
+    },
+    {
+      "id": 51,
+      "landscape": "C;C;C;C;C;C;CW;C;C;C;C;CW;CW;F;C;C;C;CW;F;F;F;C;C;CW;F;F;R;R;C;CW;F;F;R;R;F;C;CW;F;R;R;F;F;CW;F;F;R;F;F;F;"
+    },
+    {
+      "id": 52,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;"
+    },
+    {
+      "id": 53,
+      "landscape": "CW;C;C;C;C;C;CW;F;CW;CW;CW;CW;CW;F;F;F;F;F;F;F;F;F;F;F;R;R;R;R;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;"
+    },
+    {
+      "id": 54,
+      "landscape": "F;F;F;R;F;F;CW;F;F;F;R;F;CW;C;F;F;F;R;F;CW;C;R;R;B;B;F;CW;C;F;F;F;R;F;CW;C;F;F;F;R;F;CW;C;F;F;F;R;F;F;CW;"
+    },
+    {
+      "id": 55,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;R;R;R;R;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;"
+    },
+    {
+      "id": 56,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;R;R;R;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;"
+    },
+    {
+      "id": 57,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;R;R;R;R;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;"
+    },
+    {
+      "id": 58,
+      "landscape": "CW;C;C;C;C;C;CW;F;CW;CW;CW;CW;CW;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;CW;CW;CW;CW;CW;F;CW;C;C;C;C;C;CW;"
+    },
+    {
+      "id": 59,
+      "landscape": "F;F;F;F;F;F;CW;F;F;F;F;F;CW;C;F;F;F;F;F;CW;C;F;F;F;F;F;CW;C;F;F;F;F;F;CW;C;F;F;F;F;F;CW;C;F;F;F;F;F;F;CW"
+    },
+    {
+      "id": 60,
+      "landscape": "C;C;C;C;C;C;CW;C;C;C;C;C;CW;F;C;C;C;C;CW;F;F;C;C;C;CW;F;F;F;C;C;C;C;CW;F;F;C;C;C;C;C;CW;F;C;C;C;C;C;C;CW;"
+    },
+    {
+      "id": 61,
+      "landscape": "CW;C;C;C;C;C;CW;F;CW;CW;CW;CW;CW;F;F;F;F;F;F;F;F;R;R;R;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F"
+    },
+    {
+      "id": 62,
+      "landscape": "F;F;F;F;F;F;CW;F;F;F;F;F;CW;C;F;F;F;F;F;CW;C;F;F;F;F;CW;C;C;F;F;F;CW;C;C;C;F;CW;CW;C;C;C;C;CW;C;C;C;C;C;C;"
+    },
+    {
+      "id": 63,
+      "landscape": "C;C;C;C;C;C;CW;C;C;C;C;CW;CW;F;C;C;C;CW;F;F;F;C;C;CW;F;F;R;R;C;CW;F;F;R;R;F;C;CW;F;R;R;F;F;CW;F;F;R;F;F;F;"
+    },
+    {
+      "id": 64,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;"
+    },
+    {
+      "id": 65,
+      "landscape": "CW;C;C;C;C;C;CW;F;CW;CW;CW;CW;CW;F;F;F;F;F;F;F;F;F;F;F;R;R;R;R;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;"
+    },
+    {
+      "id": 66,
+      "landscape": "F;F;F;R;F;F;CW;F;F;F;R;F;CW;C;F;F;F;R;F;CW;C;R;R;B;B;F;CW;C;F;F;F;R;F;CW;C;F;F;F;R;F;CW;C;F;F;F;R;F;F;CW;"
+    },
+    {
+      "id": 67,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;R;R;R;R;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;"
+    },
+    {
+      "id": 68,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;R;R;R;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;"
+    },
+    {
+      "id": 69,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;R;R;R;R;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;"
+    },
+    {
+      "id": 70,
+      "landscape": "F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;R;R;R;R;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;"
+    },
+    {
+      "id": 71,
+      "landscape": "F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;R;R;R;R;R;R;R;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;"
+    },
+    {
+      "id": 72,
+      "landscape": "CW;C;C;C;C;C;CW;F;CW;CW;CW;CW;CW;F;F;F;F;F;F;F;F;R;R;R;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F"
+    },
+    {
+      "id": 73,
+      "landscape": "F;F;F;R;F;F;CW;F;F;F;R;F;CW;C;F;F;F;R;F;CW;C;R;R;B;B;F;CW;C;F;F;F;R;F;CW;C;F;F;F;R;F;CW;C;F;F;F;R;F;F;CW;"
+    },
+    {
+      "id": 74,
+      "landscape": "F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;R;R;R;R;R;R;R;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;"
+    },
+    {
+      "id": 75,
+      "landscape": "F;F;F;R;F;F;CW;F;F;R;R;F;CW;C;F;R;R;F;F;CW;C;R;R;F;F;CW;C;C;F;F;F;CW;C;C;C;F;CW;CW;C;C;C;C;CW;C;C;C;C;C;C;"
+    },
+    {
+      "id": 76,
+      "landscape": "CW;F;F;R;F;F;F;C;CW;F;R;R;F;F;C;CW;F;F;R;R;F;C;C;CW;F;F;R;R;C;C;C;CW;F;F;F;C;C;C;C;C;CW;F;C;C;C;C;C;C;CW;"
+    },
+    {
+      "id": 77,
+      "landscape": "CW;F;F;F;F;F;CW;C;CW;F;F;F;CW;C;C;C;CW;CW;CW;C;C;C;C;C;C;C;C;C;C;C;CW;CW;CW;C;C;C;CW;F;F;F;CW;C;CW;F;F;F;F;F;CW"
+    },
+    {
+      "id": 78,
+      "landscape": "C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;"
+    },
+    {
+      "id": 79,
+      "landscape": "C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;CW;C;C;C;C;C;CW;F;CW;C;C;C;CW;F;F;F;CW;C;CW;F;F;F;F;F;CW"
+    },
+    {
+      "id": 80,
+      "landscape": "F;F;F;F;F;F;CW;F;F;F;F;F;CW;C;F;F;F;F;F;CW;C;F;F;F;F;F;CW;C;F;F;F;F;F;CW;C;F;F;F;F;F;CW;C;F;F;F;F;F;F;CW"
+    },
+    {
+      "id": 81,
+      "landscape": "C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;C;CW;C;C;C;C;C;CW;R;CW;C;C;C;CW;F;R;F;CW;C;CW;F;F;R;F;F;CW"
+    },
+    {
+      "id": 82,
+      "landscape": "CW;F;F;F;F;F;F;C;CW;F;F;F;F;F;C;CW;F;F;F;F;F;C;CW;F;F;F;F;F;C;CW;F;F;F;F;F;C;CW;F;F;F;F;F;CW;F;F;F;F;F;F;"
+    },
+    {
+      "id": 83,
+      "landscape": "F;F;F;R;F;F;F;F;F;R;R;F;F;F;F;R;R;F;F;F;F;R;R;F;F;F;R;R;F;F;F;F;R;R;F;F;F;F;R;R;F;F;F;F;F;R;F;F;F;"
+    },
+    {
+      "id": 84,
+      "landscape": "F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;"
+    },
+    {
+      "id": 85,
+      "landscape": "F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;M;M;M;F;F;R;M;M;M;M;M;R;F;F;M;M;M;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;F;"
+    },
+    {
+      "id": 86,
+      "landscape": "CW;C;C;C;C;C;CW;F;CW;CW;CW;CW;CW;F;F;F;CW;CW;CW;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;F;F;F;R;F;F;F;"
+    }
+  ]
+} 
